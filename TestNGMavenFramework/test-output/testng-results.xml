@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results retried="2" ignored="0" total="8" passed="5" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Application landed on chrome]]>
+    </line>
+    <line>
+      <![CDATA[Application landed on chrome]]>
+    </line>
+    <line>
+      <![CDATA[Appointment successfully scheduled Confirmation alert visible]]>
+    </line>
+    <line>
+      <![CDATA[Application landed on chrome]]>
+    </line>
+    <line>
+      <![CDATA[Vital record saved successfully]]>
+    </line>
+    <line>
+      <![CDATA[Application landed on chrome]]>
+    </line>
+    <line>
+      <![CDATA[HenryJohnson patient registered]]>
+    </line>
+    <line>
+      <![CDATA[Application landed on chrome]]>
+    </line>
+    <line>
+      <![CDATA[TonyMacMillon patient registered]]>
+    </line>
+    <line>
+      <![CDATA[Application landed on chrome]]>
+    </line>
+    <line>
+      <![CDATA[Application landed on chrome]]>
+    </line>
+    <line>
+      <![CDATA[Application landed on chrome]]>
+    </line>
+    <line>
+      <![CDATA[My Test case failed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-07-23T21:05:47 IST" name="Suite" finished-at="2025-07-23T21:09:55 IST" duration-ms="247321">
+    <groups>
+      <group name="smoke">
+        <method signature="LoginTest.executeLoginTest()[pri:0, instance:TestClasses.LoginTest@38afe297]" name="executeLoginTest" class="TestClasses.LoginTest"/>
+        <method signature="RegisterTest.registerPatient(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:TestClasses.RegisterTest@23348b5d]" name="registerPatient" class="TestClasses.RegisterTest"/>
+      </group> <!-- smoke -->
+      <group name="sanity">
+        <method signature="RecordVitals.recordVitals()[pri:2, instance:TestClasses.RecordVitals@2df3b89c]" name="recordVitals" class="TestClasses.RecordVitals"/>
+        <method signature="AppointmentTest.appointmentTest()[pri:3, instance:TestClasses.AppointmentTest@4d1c00d0]" name="appointmentTest" class="TestClasses.AppointmentTest"/>
+        <method signature="ServiceQueueTest.serviceQueueTestCase()[pri:4, instance:TestClasses.ServiceQueueTest@70325e14]" name="serviceQueueTestCase" class="TestClasses.ServiceQueueTest"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2025-07-23T21:05:47 IST" name="Test" finished-at="2025-07-23T21:09:55 IST" duration-ms="247321">
+      <class name="TestClasses.RegisterTest">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:TestClasses.RegisterTest@23348b5d]" started-at="2025-07-23T21:07:02 IST" name="openBrowser" finished-at="2025-07-23T21:07:13 IST" duration-ms="10950" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Application landed on chrome]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="registerPatient(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:TestClasses.RegisterTest@23348b5d]" started-at="2025-07-23T21:07:13 IST" name="registerPatient" data-provider="registerPatientData" finished-at="2025-07-23T21:07:33 IST" duration-ms="20369" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Henry]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Johnson]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[38]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[New York]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[HenryJohnson patient registered]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- registerPatient -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClasses.RegisterTest@23348b5d]" started-at="2025-07-23T21:07:33 IST" name="closeBrowser" finished-at="2025-07-23T21:07:36 IST" duration-ms="3366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:TestClasses.RegisterTest@23348b5d]" started-at="2025-07-23T21:07:36 IST" name="openBrowser" finished-at="2025-07-23T21:07:48 IST" duration-ms="11177" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Application landed on chrome]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="registerPatient(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:TestClasses.RegisterTest@23348b5d]" started-at="2025-07-23T21:07:48 IST" name="registerPatient" data-provider="registerPatientData" finished-at="2025-07-23T21:08:09 IST" duration-ms="21270" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Tony]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[MacMillon]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[55]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Brazil]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[TonyMacMillon patient registered]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- registerPatient -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClasses.RegisterTest@23348b5d]" started-at="2025-07-23T21:08:09 IST" name="closeBrowser" finished-at="2025-07-23T21:08:12 IST" duration-ms="3506" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClasses.RegisterTest -->
+      <class name="TestClasses.AppointmentTest">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:TestClasses.AppointmentTest@4d1c00d0]" started-at="2025-07-23T21:06:02 IST" name="openBrowser" finished-at="2025-07-23T21:06:11 IST" duration-ms="9480" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Application landed on chrome]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="appointmentTest()[pri:3, instance:TestClasses.AppointmentTest@4d1c00d0]" started-at="2025-07-23T21:06:11 IST" name="appointmentTest" finished-at="2025-07-23T21:06:25 IST" depends-on-methods="TestClasses.LoginTest.executeLoginTest" duration-ms="13728" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Appointment successfully scheduled Confirmation alert visible]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- appointmentTest -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClasses.AppointmentTest@4d1c00d0]" started-at="2025-07-23T21:06:25 IST" name="closeBrowser" finished-at="2025-07-23T21:06:28 IST" duration-ms="3252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClasses.AppointmentTest -->
+      <class name="TestClasses.RecordVitals">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:TestClasses.RecordVitals@2df3b89c]" started-at="2025-07-23T21:06:28 IST" name="openBrowser" finished-at="2025-07-23T21:06:39 IST" duration-ms="10416" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Application landed on chrome]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="recordVitals()[pri:2, instance:TestClasses.RecordVitals@2df3b89c]" started-at="2025-07-23T21:06:39 IST" name="recordVitals" finished-at="2025-07-23T21:06:58 IST" duration-ms="19650" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Vital record saved successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- recordVitals -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClasses.RecordVitals@2df3b89c]" started-at="2025-07-23T21:06:58 IST" name="closeBrowser" finished-at="2025-07-23T21:07:02 IST" duration-ms="3370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClasses.RecordVitals -->
+      <class name="TestClasses.LoginTest">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:TestClasses.LoginTest@38afe297]" started-at="2025-07-23T21:05:47 IST" name="openBrowser" finished-at="2025-07-23T21:05:58 IST" duration-ms="10491" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Application landed on chrome]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="executeLoginTest()[pri:0, instance:TestClasses.LoginTest@38afe297]" started-at="2025-07-23T21:05:58 IST" name="executeLoginTest" finished-at="2025-07-23T21:05:58 IST" duration-ms="503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- executeLoginTest -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClasses.LoginTest@38afe297]" started-at="2025-07-23T21:05:58 IST" name="closeBrowser" finished-at="2025-07-23T21:06:02 IST" duration-ms="3257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClasses.LoginTest -->
+      <class name="TestClasses.ServiceQueueTest">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:TestClasses.ServiceQueueTest@70325e14]" started-at="2025-07-23T21:08:12 IST" name="openBrowser" finished-at="2025-07-23T21:08:23 IST" duration-ms="10954" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Application landed on chrome]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method retried="true" signature="serviceQueueTestCase()[pri:4, instance:TestClasses.ServiceQueueTest@70325e14]" started-at="2025-07-23T21:08:23 IST" name="serviceQueueTestCase" finished-at="2025-07-23T21:08:42 IST" duration-ms="18670" status="SKIP">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Cardiologi
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Cardiologi
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+at TestClasses.ServiceQueueTest.serviceQueueTestCase(ServiceQueueTest.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- serviceQueueTestCase -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClasses.ServiceQueueTest@70325e14]" started-at="2025-07-23T21:08:42 IST" name="closeBrowser" finished-at="2025-07-23T21:08:45 IST" duration-ms="3404" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:TestClasses.ServiceQueueTest@70325e14]" started-at="2025-07-23T21:08:45 IST" name="openBrowser" finished-at="2025-07-23T21:08:57 IST" duration-ms="11411" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Application landed on chrome]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method retried="true" signature="serviceQueueTestCase()[pri:4, instance:TestClasses.ServiceQueueTest@70325e14]" started-at="2025-07-23T21:08:57 IST" name="serviceQueueTestCase" finished-at="2025-07-23T21:09:18 IST" duration-ms="21513" status="SKIP">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Cardiologi
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Cardiologi
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+at TestClasses.ServiceQueueTest.serviceQueueTestCase(ServiceQueueTest.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- serviceQueueTestCase -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClasses.ServiceQueueTest@70325e14]" started-at="2025-07-23T21:09:18 IST" name="closeBrowser" finished-at="2025-07-23T21:09:22 IST" duration-ms="3295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:TestClasses.ServiceQueueTest@70325e14]" started-at="2025-07-23T21:09:22 IST" name="openBrowser" finished-at="2025-07-23T21:09:32 IST" duration-ms="10314" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Application landed on chrome]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="serviceQueueTestCase()[pri:4, instance:TestClasses.ServiceQueueTest@70325e14]" started-at="2025-07-23T21:09:32 IST" name="serviceQueueTestCase" finished-at="2025-07-23T21:09:51 IST" duration-ms="19284" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Cardiologi
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Cardiologi
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+at TestClasses.ServiceQueueTest.serviceQueueTestCase(ServiceQueueTest.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+            <line>
+              <![CDATA[My Test case failed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- serviceQueueTestCase -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClasses.ServiceQueueTest@70325e14]" started-at="2025-07-23T21:09:51 IST" name="closeBrowser" finished-at="2025-07-23T21:09:55 IST" duration-ms="3281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClasses.ServiceQueueTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
